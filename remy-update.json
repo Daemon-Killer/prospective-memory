@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.remy.reminders",
-  "versionCode": 20,
-  "versionName": "1.0.19",
+  "versionCode": 21,
+  "versionName": "1.0.20",
   "apkUrl": "https://drive.google.com/uc?export=download&id=17XvYljBwXW31q7T_c2T0Jmr7zrNs4YTt&confirm=t",
-  "sizeBytes": 53755650,
-  "sha256": "c63672db9b71884cc085f35055fa73950d4675b8b5fe7afb7543447724b2cee6",
-  "notes": "Improvements and fixes."
+  "sizeBytes": 53775594,
+  "sha256": "fc62d9eb0034f89d99807f1b05925d9e5a16eb468a96d95f4edf47d47a01f817",
+  "notes": "Today brings upcoming reminders, overdue tasks, tray cleanup and your ledger together. Preview exact alert times, retry missing alerts, and schedule a timed capture from the widget without reopening Remy."
 }
